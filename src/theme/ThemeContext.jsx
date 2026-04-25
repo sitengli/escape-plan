@@ -18,6 +18,8 @@ export function ThemeProvider({ children }) {
   useEffect(() => {
     window.localStorage.setItem(THEME_STORAGE_KEY, theme)
     document.documentElement.classList.toggle('dark', theme === 'dark')
+    document.documentElement.removeAttribute('data-design')
+    window.localStorage.removeItem('portfolio-design-theme')
   }, [theme])
 
   const toggleTheme = () => {

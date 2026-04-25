@@ -28,6 +28,20 @@
   --social-bg: rgba(255, 255, 255, 0.65);
   --shadow: rgba(0, 0, 0, 0.12) 0 8px 24px -12px;
 
+  /* 语义色：供组件替代写死的 neutral-* */
+  --border-ui: #d4d4d4;
+  --surface-2: #f5f5f5;
+  --ring: #171717;
+  --text-kicker: #737373;
+  --pill-bg: #0a0a0a;
+  --pill-fg: #fafafa;
+  --pill-outline-fg: #171717;
+  --control-hover-bg: #171717;
+  --control-hover-fg: #fafafa;
+  --control-hover-border: #171717;
+  --link-fg: #525252;
+  --link-hover-fg: #171717;
+
   /* 中文等 CJK 字形由 MiSans（unicode-range 子集）优先；拉丁字母由 Google Sans 优先 */
   --font-sans:
     "MiSans", "Google Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
@@ -55,6 +69,19 @@ html.dark {
   --accent-border: rgba(107, 159, 255, 0.4);
   --social-bg: rgba(30, 30, 30, 0.8);
   --shadow: rgba(0, 0, 0, 0.45) 0 12px 40px -16px;
+
+  --border-ui: #525252;
+  --surface-2: #262626;
+  --ring: #fafafa;
+  --text-kicker: #a3a3a3;
+  --pill-bg: #f5f5f5;
+  --pill-fg: #0a0a0a;
+  --pill-outline-fg: #fafafa;
+  --control-hover-bg: #fafafa;
+  --control-hover-fg: #0a0a0a;
+  --control-hover-border: #fafafa;
+  --link-fg: #a3a3a3;
+  --link-hover-fg: #fafafa;
 }
 
 @theme inline {

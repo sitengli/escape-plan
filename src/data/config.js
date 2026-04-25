@@ -1,6 +1,9 @@
+import notionGenerated from './notion.generated.json'
+
 export const uiText = {
   nav: {
     home: { zh: '首页', en: 'Home' },
+    projects: { zh: '项目', en: 'Projects' },
     work: { zh: '履历', en: 'Work' },
     themeToLight: { zh: '切换到浅色模式', en: 'Switch to light mode' },
     themeToDark: { zh: '切换到深色模式', en: 'Switch to dark mode' },
@@ -12,20 +15,47 @@ export const uiText = {
     shippedProductOpensNewTab: { zh: '在新标签页打开', en: 'Opens in a new tab' },
     contactTitle: { zh: '联系方式', en: 'Contact' },
     viewProject: { zh: '查看项目', en: 'View Project' },
+    viewAllProjects: { zh: '查看全部', en: 'View all' },
   },
   work: {
     cv: { zh: '履历', en: 'CV' },
     pageTitle: { zh: '工作经历', en: 'Work Experience' },
   },
+  projects: {
+    kicker: { zh: '作品集', en: 'Portfolio' },
+    pageTitle: { zh: '项目作品', en: 'Case Studies' },
+    intro: {
+      zh: '从多维表格易用化到文档 AI 原生化：每个条目包含背景、挑战、过程、技术栈与可量化结果，便于快速了解设计取舍与业务影响。',
+      en: 'From Base usability to native Docs AI: each case covers context, constraints, process, stack, and measurable outcomes—so you can scan decisions and impact quickly.',
+    },
+  },
   project: {
     notFound: { zh: '项目不存在', en: 'Project Not Found' },
     unknownId: { zh: '未找到该项目', en: 'Unknown project id' },
     backHome: { zh: '返回首页', en: 'Back to Home' },
+    backToProjects: { zh: '全部项目', en: 'All projects' },
+    prev: { zh: '上一项', en: 'Previous' },
+    next: { zh: '下一项', en: 'Next' },
     background: { zh: '项目背景', en: 'Background' },
     challenge: { zh: '挑战', en: 'Challenge' },
     process: { zh: '过程', en: 'Process' },
     stack: { zh: '技术栈', en: 'Stack' },
     coreResults: { zh: '核心成果', en: 'Core Results' },
+    breadcrumbHome: { zh: '首页', en: 'Home' },
+    heroEyebrow: { zh: '项目', en: 'Project' },
+    openOnline: { zh: '在线打开', en: 'Open online' },
+    openOnlineAria: { zh: '在新标签页打开线上产品', en: 'Open the live product in a new tab' },
+    previewHint: {
+      zh: '选中缩略图以预览；视频可在上方播放。',
+      en: 'Pick a thumbnail to preview. Videos play in the frame above.',
+    },
+    mediaVideo: { zh: '视频', en: 'Video' },
+    mediaImage: { zh: '图片', en: 'Image' },
+    selectMediaThumb: { zh: '选择媒体', en: 'Select media' },
+    bodyEmptyHint: {
+      zh: '本条记录在 Notion 中暂无页面正文，或尚未重新同步。请在数据库行页面内撰写内容后运行 npm run sync:notion。',
+      en: 'No page body on this database row yet, or sync is stale. Add content on the row page in Notion, then run npm run sync:notion.',
+    },
   },
 }
 
@@ -76,6 +106,8 @@ export const shippedProducts = [
     id: 'lark-forms',
     name: { zh: '飞书问卷', en: 'Lark Forms' },
     href: 'https://forms.larksuite.com/',
+    /** forms 子域无独立 favicon（/favicon.ico 为 HTML），解析图标用套件主站 */
+    faviconHost: 'www.larksuite.com',
   },
   {
     id: 'lark-base',
@@ -174,7 +206,7 @@ export const workExperiences = [
   },
 ]
 
-export const projectList = [
+const localProjectList = [
   {
     id: 'lark-survey',
     name: { zh: '新版飞书问卷', en: 'New Feishu Survey' },
@@ -239,6 +271,45 @@ export const projectList = [
       },
     ],
     stack: ['Figma', 'Data collaboration', 'Workflow design', 'Stakeholder alignment'],
+    /** 详情页右侧媒体区：首项为视频，其余为图；可替换为自有素材 URL */
+    externalUrl: 'https://www.larksuite.com/lp/en/base-unbundle',
+    previewMeta: {
+      zh: 'Base · 周 DAU 69k+ · 问卷后查询 82%',
+      en: 'Base · 69k+ weekly DAU · 82% post-survey query',
+    },
+    gallery: [
+      {
+        type: 'video',
+        src: 'https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4',
+        poster: 'https://picsum.photos/id/1060/960/540',
+        thumbSrc: 'https://picsum.photos/id/1060/320/180',
+        label: { zh: '演示视频', en: 'Demo reel' },
+      },
+      {
+        type: 'image',
+        src: 'https://picsum.photos/id/16/1600/900',
+        thumbSrc: 'https://picsum.photos/id/16/320/180',
+        label: { zh: '界面一', en: 'Screen 1' },
+      },
+      {
+        type: 'image',
+        src: 'https://picsum.photos/id/48/1600/900',
+        thumbSrc: 'https://picsum.photos/id/48/320/180',
+        label: { zh: '界面二', en: 'Screen 2' },
+      },
+      {
+        type: 'image',
+        src: 'https://picsum.photos/id/180/1600/900',
+        thumbSrc: 'https://picsum.photos/id/180/320/180',
+        label: { zh: '界面三', en: 'Screen 3' },
+      },
+      {
+        type: 'image',
+        src: 'https://picsum.photos/id/28/1600/900',
+        thumbSrc: 'https://picsum.photos/id/28/320/180',
+        label: { zh: '界面四', en: 'Screen 4' },
+      },
+    ],
   },
   {
     id: 'lark-portal',
@@ -440,6 +511,39 @@ export const projectList = [
   },
 ]
 
+/**
+ * 若 sync 里暂未带上「发布站」链接，可在此为某 id 写死 `*.notion.site`（作「在发布站打开」外链，非内嵌）
+ */
+const NOTION_PUBLIC_URL_OVERRIDES = {
+  'docs-ai-native':
+    'https://dent-gull-599.notion.site/ebd/34b46af233af8053b17acd0207bdc1df',
+}
+
+function mergeNotionPublicUrls(projects) {
+  if (!Array.isArray(projects)) return projects
+  return projects.map((p) => {
+    const u = NOTION_PUBLIC_URL_OVERRIDES[p.id]
+    if (!u) return p
+    return p.notionPublicUrl ? p : { ...p, notionPublicUrl: u }
+  })
+}
+
+/** 运行 `npm run sync:notion` 且 `notion.generated.json` 含项目时，整站项目列表来自 Notion */
+export const projectList =
+  Array.isArray(notionGenerated.projects) && notionGenerated.projects.length > 0
+    ? mergeNotionPublicUrls(notionGenerated.projects)
+    : localProjectList
+
 export function getProjectById(id) {
   return projectList.find((project) => project.id === id)
+}
+
+export function getProjectNeighbors(id) {
+  const index = projectList.findIndex((project) => project.id === id)
+  if (index < 0) return { index: -1, prev: null, next: null }
+  return {
+    index,
+    prev: index > 0 ? projectList[index - 1] : null,
+    next: index < projectList.length - 1 ? projectList[index + 1] : null,
+  }
 }
