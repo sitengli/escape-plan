@@ -1,0 +1,36 @@
+# 在 Cursor 中连接 Notion MCP 后，将下面整段作为对 Agent 的说明，或让 Agent 调用 notion-create-database：
+
+父页面 ID（「作品集」页）: 34b46af2-33af-8013-b198-fb204e2947ca
+数据库标题建议: 网站项目 CMS
+
+--- SCHEMA（notion-create-database 的 schema 参数，整段一个字符串）---
+
+CREATE TABLE (
+  "Name" TITLE COMMENT '中文项目名（站内标题）',
+  "Slug" RICH_TEXT COMMENT 'URL 段，如 lark-query',
+  "Name EN" RICH_TEXT,
+  "Year" RICH_TEXT,
+  "Role ZH" RICH_TEXT,
+  "Role EN" RICH_TEXT,
+  "Summary ZH" RICH_TEXT,
+  "Summary EN" RICH_TEXT,
+  "Preview meta ZH" RICH_TEXT,
+  "Preview meta EN" RICH_TEXT,
+  "Tags" MULTI_SELECT('易用':green, 'AI':purple, 'Base':blue, 'Docs':orange, '自动化':yellow, '移动':pink, '数据':brown, '协作':gray),
+  "Stack" MULTI_SELECT('Figma':blue, 'Research':green, 'Mobile':orange, 'Web':yellow, 'Design system':purple, 'CCM':pink, 'Prototyping':brown),
+  "External URL" URL,
+  "Video URL" URL,
+  "Detail embed URL" URL,
+  "Hero" FILES,
+  "Gallery" FILES,
+  "Sort" NUMBER,
+  "Sync body" CHECKBOX
+)
+
+--- 建库后 ---
+
+1. 打开 Notion Integration（与 npm sync 用的是同一个），把新数据库连接给该 Integration。
+2. 复制数据库 URL 中的 ID，写入本地 .env 的 NOTION_DATABASE_ID。
+3. 在项目根目录执行: npm run sync:notion
+
+多选标签可在 Notion 里随时增删；若改名，请同步修改 scripts/notion-sync.mjs 中的属性名列表。

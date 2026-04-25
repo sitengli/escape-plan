@@ -1,0 +1,706 @@
+{
+  "syncedAt": "2026-04-25T16:13:49.019Z",
+  "databaseId": "06c1a6a68c9c4962b7a3821dfca559d8",
+  "projects": [
+    {
+      "id": "lark-query",
+      "notionPageId": "34b46af2-33af-8142-9b15-f0ea5d0366a2",
+      "contentSource": "notion",
+      "name": {
+        "zh": "多维表格查询界面",
+        "en": "多维表格查询界面"
+      },
+      "role": {
+        "zh": "",
+        "en": ""
+      },
+      "year": "2023",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "previewMeta": null,
+      "tags": [
+        "Base",
+        "易用"
+      ],
+      "stack": [],
+      "results": [],
+      "background": {
+        "zh": "",
+        "en": ""
+      },
+      "challenge": {
+        "zh": "",
+        "en": ""
+      },
+      "process": {
+        "zh": "",
+        "en": ""
+      },
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/notion-media/lark-query/img-1.png",
+          "thumbSrc": "/notion-media/lark-query/img-1.png",
+          "label": {
+            "zh": "图 1",
+            "en": "Image 1"
+          }
+        }
+      ],
+      "notionBlocks": []
+    },
+    {
+      "id": "lark-survey",
+      "notionPageId": "34b46af2-33af-8145-924a-d3abf5cdf641",
+      "contentSource": "notion",
+      "name": {
+        "zh": "新版飞书问卷",
+        "en": "新版飞书问卷"
+      },
+      "role": {
+        "zh": "",
+        "en": ""
+      },
+      "year": "2023",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "previewMeta": null,
+      "tags": [
+        "Base",
+        "易用"
+      ],
+      "stack": [],
+      "results": [],
+      "background": {
+        "zh": "",
+        "en": ""
+      },
+      "challenge": {
+        "zh": "",
+        "en": ""
+      },
+      "process": {
+        "zh": "",
+        "en": ""
+      },
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/notion-media/lark-survey/img-1.png",
+          "thumbSrc": "/notion-media/lark-survey/img-1.png",
+          "label": {
+            "zh": "图 1",
+            "en": "Image 1"
+          }
+        }
+      ],
+      "notionBlocks": []
+    },
+    {
+      "id": "lark-automation",
+      "notionPageId": "34b46af2-33af-815a-b386-df96878a1f18",
+      "contentSource": "notion",
+      "name": {
+        "zh": "工作配方",
+        "en": "工作配方"
+      },
+      "role": {
+        "zh": "",
+        "en": ""
+      },
+      "year": "2024",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "previewMeta": null,
+      "tags": [
+        "易用",
+        "AI",
+        "自动化"
+      ],
+      "stack": [],
+      "results": [],
+      "background": {
+        "zh": "",
+        "en": ""
+      },
+      "challenge": {
+        "zh": "",
+        "en": ""
+      },
+      "process": {
+        "zh": "",
+        "en": ""
+      },
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/notion-media/lark-automation/img-1.png",
+          "thumbSrc": "/notion-media/lark-automation/img-1.png",
+          "label": {
+            "zh": "图 1",
+            "en": "Image 1"
+          }
+        }
+      ],
+      "notionBlocks": []
+    },
+    {
+      "id": "lark-portal",
+      "notionPageId": "34b46af2-33af-81c0-819d-ccd9177122b1",
+      "contentSource": "notion",
+      "name": {
+        "zh": "多维表格门户页面",
+        "en": "多维表格门户页面"
+      },
+      "role": {
+        "zh": "",
+        "en": ""
+      },
+      "year": "2024",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "previewMeta": null,
+      "tags": [
+        "Base",
+        "易用"
+      ],
+      "stack": [],
+      "results": [],
+      "background": {
+        "zh": "",
+        "en": ""
+      },
+      "challenge": {
+        "zh": "",
+        "en": ""
+      },
+      "process": {
+        "zh": "",
+        "en": ""
+      },
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/notion-media/lark-portal/img-1.png",
+          "thumbSrc": "/notion-media/lark-portal/img-1.png",
+          "label": {
+            "zh": "图 1",
+            "en": "Image 1"
+          }
+        }
+      ],
+      "notionBlocks": []
+    },
+    {
+      "id": "docs-ai-native",
+      "notionPageId": "34b46af2-33af-81ca-b184-c5e61975b2f6",
+      "contentSource": "notion",
+      "name": {
+        "zh": "AI 能力入口原生化改造",
+        "en": "AI 能力入口原生化改造"
+      },
+      "role": {
+        "zh": "",
+        "en": ""
+      },
+      "year": "2025",
+      "summary": {
+        "zh": "",
+        "en": ""
+      },
+      "previewMeta": null,
+      "tags": [
+        "AI",
+        "Docs"
+      ],
+      "stack": [],
+      "results": [],
+      "background": {
+        "zh": "",
+        "en": ""
+      },
+      "challenge": {
+        "zh": "",
+        "en": ""
+      },
+      "process": {
+        "zh": "",
+        "en": ""
+      },
+      "notionOpenUrl": "https://www.notion.so/AI-34b46af233af8053b17acd0207bdc1df?source=copy_link",
+      "gallery": [
+        {
+          "type": "image",
+          "src": "/notion-media/docs-ai-native/img-1.png",
+          "thumbSrc": "/notion-media/docs-ai-native/img-1.png",
+          "label": {
+            "zh": "图 1",
+            "en": "Image 1"
+          }
+        }
+      ],
+      "notionBlocks": [
+        {
+          "object": "block",
+          "id": "34d46af2-33af-8018-ada7-e8f31c0a273f",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "问题定位：炫彩 UI 导致期待过高",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "问题定位：炫彩 UI 导致期待过高",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        },
+        {
+          "object": "block",
+          "id": "34d46af2-33af-8072-a0c8-d391e649f939",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "quote",
+          "quote": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "2023 年的 AI 产品普遍采用炫彩 UI 和开放式入口，试图营造“万能 AI”的感觉。但这导致用户期待过高，实际体验后发现 AI 并不能解决所有问题，反而产生失望。数据显示：Docs AI 渗透率从 2.85% 跌至 1.53%（-46%）。",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "2023 年的 AI 产品普遍采用炫彩 UI 和开放式入口，试图营造“万能 AI”的感觉。但这导致用户期待过高，实际体验后发现 AI 并不能解决所有问题，反而产生失望。数据显示：Docs AI 渗透率从 2.85% 跌至 1.53%（-46%）。",
+                "href": null
+              }
+            ],
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        },
+        {
+          "object": "block",
+          "id": "34d46af2-33af-8037-ad0d-c701eb222a2c",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "我的设计策略：从「万能」到「原生」",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "我的设计策略：从「万能」到「原生」",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        },
+        {
+          "object": "block",
+          "id": "34d46af2-33af-80af-b13e-c81666205c2b",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "我提出的核心判断是：",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "我提出的核心判断是：",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "不要让用户面对空白对话框自己摸索，而是提供原生、明确、可被感知的 AI 服务",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "不要让用户面对空白对话框自己摸索，而是提供原生、明确、可被感知的 AI 服务",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "。",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "。",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        },
+        {
+          "object": "block",
+          "id": "34d46af2-33af-80f8-8a2f-e2d5b66519c9",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:03:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "设计实现：三个关键改变",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "设计实现：三个关键改变",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        },
+        {
+          "object": "block",
+          "id": "34d46af2-33af-80a7-876c-ce61fbc8cdd9",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:04:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "弱化 AI 全能性\n",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "弱化 AI 全能性\n",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "用“四芒星 ✨ + 功能”图标替代炫彩 AI 头像，让 AI 能力融入原生功能",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "用“四芒星 ✨ + 功能”图标替代炫彩 AI 头像，让 AI 能力融入原生功能",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        },
+        {
+          "object": "block",
+          "id": "34d46af2-33af-802a-bdf2-f8525f2ce875",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:04:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "包装为用户视角的服务\n",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "包装为用户视角的服务\n",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "将预设提示词包装为用户视角的原生功能（“调整语气”、“扩写内容”、“总结要点”），而不是让用户自己输入 prompt",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "将预设提示词包装为用户视角的原生功能（“调整语气”、“扩写内容”、“总结要点”），而不是让用户自己输入 prompt",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        },
+        {
+          "object": "block",
+          "id": "34d46af2-33af-80bf-aae0-d80a2d5a378b",
+          "parent": {
+            "type": "page_id",
+            "page_id": "34b46af2-33af-81ca-b184-c5e61975b2f6"
+          },
+          "created_time": "2026-04-25T16:03:00.000Z",
+          "last_edited_time": "2026-04-25T16:04:00.000Z",
+          "created_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "last_edited_by": {
+            "object": "user",
+            "id": "c4479ef7-dc1d-4e82-a198-7be49d855e41"
+          },
+          "has_children": false,
+          "in_trash": false,
+          "type": "paragraph",
+          "paragraph": {
+            "rich_text": [
+              {
+                "type": "text",
+                "text": {
+                  "content": "推广到整个套件\n",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "推广到整个套件\n",
+                "href": null
+              },
+              {
+                "type": "text",
+                "text": {
+                  "content": "与 Design System 合作，将这套设计语言推广至飞书文档套件",
+                  "link": null
+                },
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                },
+                "plain_text": "与 Design System 合作，将这套设计语言推广至飞书文档套件",
+                "href": null
+              }
+            ],
+            "icon": null,
+            "color": "default"
+          },
+          "archived": false,
+          "children": []
+        }
+      ]
+    }
+  ]
+}
